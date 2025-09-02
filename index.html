@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lolzz - Free & Premium Mobile Games Hub</title>
+  <meta name="description" content="Lolzz offers the best mobile games including free, trending, and premium titles like Free Fire MAX, PUBG, GTA, and more. Download for Android & iOS.">
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif;transition:all 0.3s ease;}
+    :root{
+      --primary:#6c5ce7;--secondary:#a29bfe;--accent:#fd79a8;
+      --dark:#1a1a2e;--light:#f7f7f7;--gold:#f9ca24;
+      --bg:var(--dark);--text:var(--light);
+    }
+    body{background:var(--bg);color:var(--text);line-height:1.6;}
+    header{background:rgba(26,26,46,0.9);padding:1rem;position:sticky;top:0;z-index:100;display:flex;justify-content:space-between;align-items:center;}
+    .logo{font-size:1.8rem;font-weight:800;background:linear-gradient(45deg,var(--accent),var(--secondary));-webkit-background-clip:text;color:transparent;}
+    nav ul{list-style:none;display:flex;gap:1rem;}
+    nav a{color:var(--text);text-decoration:none;font-weight:600;}
+    nav a:hover{color:var(--accent);}
+    .hero{padding:5rem 1rem;text-align:center;background:url('https://images.unsplash.com/photo-1519669556878-63bdad8a1a49?auto=format&fit=crop&w=1500&q=80')center/cover no-repeat;position:relative;}
+    .hero::before{content:'';position:absolute;inset:0;background:rgba(0,0,0,0.6);} 
+    .hero-content{position:relative;max-width:700px;margin:auto;}
+    .hero h2{font-size:3rem;margin-bottom:1rem;background:linear-gradient(45deg,var(--secondary),var(--accent));-webkit-background-clip:text;color:transparent;}
+    .btn{padding:0.7rem 1.5rem;background:linear-gradient(45deg,var(--primary),var(--secondary));color:#fff;border-radius:50px;text-decoration:none;font-weight:600;display:inline-block;}
+    .section-title{text-align:center;font-size:2rem;margin:3rem 0;}
+    .games-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem;padding:1rem;}
+    .game-card{background:rgba(255,255,255,0.05);padding:1rem;border-radius:12px;text-align:center;}
+    .game-card h3{margin:0.5rem 0;}
+    .download-btn{display:block;margin:0.3rem auto;padding:0.5rem;background:linear-gradient(45deg,var(--primary),var(--secondary));border-radius:6px;color:#fff;text-decoration:none;}
+    .carousel{display:flex;overflow-x:auto;gap:1rem;padding:1rem;scroll-behavior:smooth;}
+    .carousel::-webkit-scrollbar{display:none;}
+    .carousel-card{min-width:250px;background:rgba(255,255,255,0.08);border-radius:12px;overflow:hidden;text-align:center;}
+    .carousel-card img{width:100%;height:150px;object-fit:cover;}
+    .carousel-card h3{padding:0.5rem;}
+    .gold-btn{background:linear-gradient(45deg,#f9ca24,#f6e58d);color:#000;font-weight:bold;}
+    footer{background:#000;padding:2rem;text-align:center;}
+    .back-to-top{position:fixed;bottom:20px;right:20px;background:var(--accent);color:#fff;border:none;border-radius:50%;width:40px;height:40px;cursor:pointer;font-size:1.2rem;display:none;}
+  </style>
+</head>
+<body>
+<header>
+  <div class="logo">🎮 Lolzz</div>
+  <nav>
+    <ul>
+      <li><a href="#featured">Featured</a></li>
+      <li><a href="#downloads">Top Downloads</a></li>
+      <li><a href="#trending">Trending</a></li>
+      <li><a href="#premium">Premium</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <h2>Play, Download, Enjoy!</h2>
+    <p>Discover the best mobile games, from free to premium classics.</p>
+    <a href="#featured" class="btn">Explore Games</a>
+  </div>
+</section>
+
+<section id="featured">
+  <h2 class="section-title">Featured Games</h2>
+  <div class="games-grid">
+    <div class="game-card"><h3>Free Fire MAX</h3><a class="download-btn" href="https://play.google.com/store/apps/details?id=com.dts.freefiremax" target="_blank">Android</a><a class="download-btn" href="https://apps.apple.com/app/id1480516829" target="_blank">iOS</a></div>
+    <div class="game-card"><h3>PUBG Mobile</h3><a class="download-btn" href="https://play.google.com/store/apps/details?id=com.tencent.ig" target="_blank">Android</a><a class="download-btn" href="https://apps.apple.com/app/id1330123889" target="_blank">iOS</a></div>
+    <div class="game-card"><h3>Call of Duty Mobile</h3><a class="download-btn" href="https://play.google.com/store/apps/details?id=com.activision.callofduty.shooter" target="_blank">Android</a><a class="download-btn" href="https://apps.apple.com/app/id1287282214" target="_blank">iOS</a></div>
+  </div>
+</section>
+
+<section id="downloads">
+  <h2 class="section-title">Top Downloads</h2>
+  <div class="games-grid">
+    <div class="game-card"><h3>Roblox</h3><a class="download-btn" href="https://play.google.com/store/apps/details?id=com.roblox.client" target="_blank">Android</a><a class="download-btn" href="https://apps.apple.com/app/id431946152" target="_blank">iOS</a></div>
+    <div class="game-card"><h3>Subway Surfers</h3><a class="download-btn" href="https://play.google.com/store/apps/details?id=com.kiloo.subwaysurf" target="_blank">Android</a><a class="download-btn" href="https://apps.apple.com/app/id512939461" target="_blank">iOS</a></div>
+  </div>
+</section>
+
+<section id="trending">
+  <h2 class="section-title">Trending Now</h2>
+  <div class="carousel">
+    <div class="carousel-card"><img src="https://i.ibb.co/y4ZV6tY/amongus.jpg"><h3>Among Us</h3></div>
+    <div class="carousel-card"><img src="https://i.ibb.co/fXtzVbV/bgmi.jpg"><h3>BGMI</h3></div>
+    <div class="carousel-card"><img src="https://i.ibb.co/qWxw7fM/genshin.jpg"><h3>Genshin Impact</h3></div>
+    <div class="carousel-card"><img src="https://i.ibb.co/2gX6fHp/minecraft.jpg"><h3>Minecraft</h3></div>
+  </div>
+</section>
+
+<section id="premium">
+  <h2 class="section-title">Premium Free Games</h2>
+  <div class="carousel">
+    <div class="carousel-card"><img src="https://i.ibb.co/ZGv0R2W/asphalt9.jpg"><h3>Asphalt 9</h3><a class="download-btn" href="https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftA9HM" target="_blank">Android</a><a class="download-btn" href="https://apps.apple.com/app/id805603214" target="_blank">iOS</a></div>
+    <div class="carousel-card"><img src="https://i.ibb.co/BfXbkNs/mc5.jpg"><h3>Modern Combat 5</h3><a class="download-btn" href="https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftM5HM" target="_blank">Android</a><a class="download-btn" href="https://apps.apple.com/app/id656176278" target="_blank">iOS</a></div>
+  </div>
+
+  <h2 class="section-title">Premium Paid Games</h2>
+  <div class="carousel">
+    <div class="carousel-card"><img src="https://i.ibb.co/mv2wB7z/gta.jpg"><h3>GTA San Andreas</h3><a class="download-btn gold-btn" href="https://play.google.com/store/apps/details?id=com.rockstargames.gtasa" target="_blank">Android</a><a class="download-btn gold-btn" href="https://apps.apple.com/app/id763692274" target="_blank">iOS</a></div>
+    <div class="carousel-card"><img src="https://i.ibb.co/7p4mVsm/vice.jpg"><h3>GTA Vice City</h3><a class="download-btn gold-btn" href="https://play.google.com/store/apps/details?id=com.rockstargames.gtavc" target="_blank">Android</a><a class="download-btn gold-btn" href="https://apps.apple.com/app/id578448682" target="_blank">iOS</a></div>
+    <div class="carousel-card"><img src="https://i.ibb.co/z6tnR9n/gta3.jpg"><h3>GTA III</h3><a class="download-btn gold-btn" href="https://play.google.com/store/apps/details?id=com.rockstar.gta3" target="_blank">Android</a><a class="download-btn gold-btn" href="https://apps.apple.com/app/id479662730" target="_blank">iOS</a></div>
+  </div>
+</section>
+
+<footer>
+  <p>© <span id="year"></span> Lolzz Game Hub. All Rights Reserved.</p>
+</footer>
+<button class="back-to-top" id="backTop">⬆</button>
+
+<script>
+  document.getElementById('year').textContent=new Date().getFullYear();
+  const backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',()=>{backTop.style.display=window.scrollY>200?'block':'none';});
+  backTop.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+</script>
+</body>
+</html>
